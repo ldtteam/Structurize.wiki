@@ -39,15 +39,15 @@ Allows the block to toggle visibility in the list of blueprints displayed to the
 
 Bunches together files with the same anchor + ending in a number "name1.blueprint, name2.blueprint, etc" and then displays a number picker.
 
-# Named
+## Named
 
 Displays the name your anchor dictates instead of the file name in the UI. Also bunches together those that report the same name and shows an alternative picker.
 
-# Requirements
+## Requirements
 
 Allows you to create special requirements that have to be fulfilled before placement (e.g. the anchor block as an item in the inventory).
 
-# Special Creative Handler
+## Special Creative Handler
 
 Some blocks might require special handling when placed (e.g. place the anchor first, use a structure placement handler, etc)
 The block implementation can define all of this.
